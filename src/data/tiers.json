@@ -1,0 +1,164 @@
+{
+  "category": "Main game, DLC, optional & minor bosses (personal)",
+  "tierOrder": [
+    "S",
+    "A",
+    "B",
+    "C"
+  ],
+  "tiers": {
+    "S": [
+      {
+        "name": "Knight Artorias",
+        "note": "A pure skill handshake—aggressive, legible, and tragically human. The arena and OST sell the myth in one pass.",
+        "image": "/bosses/knight-artorias.png"
+      },
+      {
+        "name": "Dragon Slayer Ornstein & Executioner Smough",
+        "note": "Anor Londo’s gatekeepers: mastering two rhythms at once never stops feeling like a graduation exam.",
+        "image": "/bosses/dragon-slayer-ornstein-executioner-smough.png"
+      },
+      {
+        "name": "Manus, Father of the Abyss",
+        "note": "Relentless, spooky pressure with just enough tells to chase mastery. Feels like falling into bad weather.",
+        "image": "/bosses/manus-father-of-the-abyss.jpg"
+      }
+    ],
+    "A": [
+      {
+        "name": "Black Dragon Kalameet",
+        "note": "Spectacle done with teeth—tail sweeps and breath lanes teach you to respect distance and patience.",
+        "image": "/bosses/black-dragon-kalameet.png"
+      },
+      {
+        "name": "Lord Gwyn, Lord of Cinder",
+        "note": "A quiet, desperate finale. Parry or not, it’s melancholy first and a duel second—perfect closure.",
+        "image": "/bosses/lord-gwyn-lord-of-cinder.png"
+      },
+      {
+        "name": "The Four Kings",
+        "note": "Claustrophobic DPS math dressed as a siege. Hated and loved in equal measure; unforgettable tension.",
+        "image": "/bosses/the-four-kings.png"
+      },
+      {
+        "name": "Great Grey Wolf Sif",
+        "note": "Clean moveset with a story weight that lands harder than any health bar—especially on repeat journeys.",
+        "image": "/bosses/great-grey-wolf-sif.png"
+      },
+      {
+        "name": "Chaos Witch Quelaag",
+        "note": "Blighttown’s payoff: readable waves, a dramatic arena, and a fair sprint back once you learn her tells.",
+        "image": "/bosses/chaos-witch-quelaag.png"
+      },
+      {
+        "name": "Dark Sun Gwyndolin",
+        "note": "Optional masterclass in spacing—an endless corridor duel that feels nothing like the rest of Lordran.",
+        "image": "/bosses/dark-sun-gwyndolin.png"
+      },
+      {
+        "name": "Bell Gargoyles",
+        "note": "The first real wall: spacing, patience, and panic control. Cheap at times, but a rite of passage.",
+        "image": "/bosses/bell-gargoyles.png"
+      }
+    ],
+    "B": [
+      {
+        "name": "Sanctuary Guardian",
+        "note": "Fast DLC opener with readable patterns; odd arena edges keep it from the top shelf for me.",
+        "image": "/bosses/sanctuary-guardian.png"
+      },
+      {
+        "name": "Taurus Demon",
+        "note": "The Undead Burg gatekeeper: a simple duel that still teaches lock-on discipline and panic management on a narrow bridge.",
+        "image": "/bosses/taurus-demon.png"
+      },
+      {
+        "name": "Stray Demon",
+        "note": "Return to the asylum’s surprise hitbox lesson—chunky AoE tells that reward calm sidesteps more than greed.",
+        "image": "/bosses/stray-demon.png"
+      },
+      {
+        "name": "Ceaseless Discharge",
+        "note": "More theatre than finesse—lava arms, perilous edges, and that infamous bait if you know the trick.",
+        "image": "/bosses/ceaseless-discharge.png"
+      },
+      {
+        "name": "Hydra",
+        "note": "Methodical set-piece: wade, bait heads, punish—slow unless you’ve got the rhythm, but a fair ‘mini epic.’",
+        "image": "/bosses/hydra.png"
+      },
+      {
+        "name": "Havel the Rock",
+        "note": "Optional brick wall: a walking tutorial on stamina, backstabs, and not panic-rolling his signature slam.",
+        "image": "/bosses/havel-the-rock.webp"
+      },
+      {
+        "name": "Capra Demon",
+        "note": "The dogs and the staircase are the real director—frantic wiring that still lands as a grimy rite of passage.",
+        "image": "/bosses/capra-demon.png"
+      },
+      {
+        "name": "Gaping Dragon",
+        "note": "Goofy horror spectacle with a fair teachable fight—more memorable for the reveal than the pushback.",
+        "image": "/bosses/gaping-dragon.png"
+      },
+      {
+        "name": "Iron Golem",
+        "note": "Timing puzzle on a narrow roof—fine choreography, but wind and footing add friction that isn’t always fair.",
+        "image": "/bosses/iron-golem.png"
+      },
+      {
+        "name": "Gravelord Nito",
+        "note": "Atmosphere carries harder than the moveset; skeleton RNG can bully lighter builds into chip chaos.",
+        "image": "/bosses/gravelord-nito.png"
+      },
+      {
+        "name": "Seath the Scaleless (crystal cave)",
+        "note": "The eternal immortal gimmick is fine; the blind stumble to crystals less so—clarity dips at the payoff.",
+        "image": "/bosses/seath-the-scaleless-crystal-cave.png"
+      },
+      {
+        "name": "Crossbreed Priscilla",
+        "note": "Interesting invis gimmick, but the fight can stall into guessing games unless you’re decisive.",
+        "image": "/bosses/crossbreed-priscilla.png"
+      }
+    ],
+    "C": [
+      {
+        "name": "Pinwheel",
+        "note": "A meme for a reason—more lore delivery than encounter. Blink and it’s over.",
+        "image": "/bosses/pinwheel.png"
+      },
+      {
+        "name": "Moonlight Butterfly",
+        "note": "Pretty set piece, slow pacing; more waiting than dancing unless you lean hard into ranged answers.",
+        "image": "/bosses/moonlight-butterfly.png"
+      },
+      {
+        "name": "Hellkite Dragon (bridge wyvern)",
+        "note": "Bridge terror turned cat-and-mouse—awkward lock-on geometry and bow/plunge theatrics more than a clean duel.",
+        "image": "/bosses/hellkite-dragon-bridge-wyvern.png"
+      },
+      {
+        "name": "Demon Firesage",
+        "note": "Same demon template you’ve already wrestled—serviceable AoE patterns, low novelty after Capra and Stray.",
+        "image": "/bosses/demon-firesage.jpg"
+      },
+      {
+        "name": "Asylum Demon (tutorial)",
+        "note": "Introduces weight and timing—important, but it’s scaffolding, not a destination.",
+        "image": "/bosses/asylum-demon-tutorial.png"
+      },
+      {
+        "name": "Bed of Chaos",
+        "note": "Platforming roulette with splash damage karma. The idea is grand; the moment-to-moment is famously cruel.",
+        "image": "/bosses/bed-of-chaos.jpg"
+      },
+      {
+        "name": "Centipede Demon",
+        "note": "Lava footing and camera pressure steal the spotlight from what could’ve been a fun alien brawl.",
+        "image": "/bosses/centipede-demon.png"
+      }
+    ]
+  }
+}

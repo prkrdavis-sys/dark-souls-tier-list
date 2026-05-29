@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%94%A5</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dark Souls Tier List — fan-made boss and weapon tier rankings. Not affiliated."
+    />
+    <title>Dark Souls Tier List — Boss Tiers &amp; Weapons</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="nexus-fog" aria-hidden="true">
+      <div class="nexus-fog__glow"></div>
+      <div class="nexus-fog__layer nexus-fog__layer--distant"></div>
+      <div class="nexus-fog__layer nexus-fog__layer--deep"></div>
+      <div class="nexus-fog__layer nexus-fog__layer--mid"></div>
+      <div class="nexus-fog__layer nexus-fog__layer--near"></div>
+      <div class="nexus-fog__sheet nexus-fog__sheet--a"></div>
+      <div class="nexus-fog__sheet nexus-fog__sheet--b"></div>
+      <div class="fog-wall"></div>
+    </div>
+    <canvas id="bonfire-canvas" aria-hidden="true"></canvas>
+    <canvas id="forge-canvas" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+    <div id="app">
+      <header class="hero panel">
+        <p class="hero-eyebrow">Fan-made · curated</p>
+        <h1 class="hero-title">Dark Souls Tier List</h1>
+        <p class="hero-tagline">My <strong>Dark Souls</strong> boss rankings—<em>patch 1.0 spirit</em>.</p>
+        <p class="hero-thesis">
+          Combat clarity, fair reads, and the knot in your chest when the music hits—weighted over raw
+          difficulty or nostalgia.
+        </p>
+      </header>
+
+      <nav class="tab-bar panel" aria-label="Primary">
+        <div class="tab-bar-inner" role="tablist">
+          <button
+            type="button"
+            class="tab tab--bosses"
+            role="tab"
+            id="tab-bosses"
+            aria-selected="true"
+            aria-controls="panel-bosses"
+            tabindex="0"
+          >
+            <span class="tab-icon" aria-hidden="true">⚔</span>
+            <span class="tab-label">Boss tiers</span>
+          </button>
+          <button
+            type="button"
+            class="tab tab--weapons"
+            role="tab"
+            id="tab-weapons"
+            aria-selected="false"
+            aria-controls="panel-weapons"
+            tabindex="-1"
+          >
+            <span class="tab-icon" aria-hidden="true">🗡</span>
+            <span class="tab-label">Weapon tiers</span>
+          </button>
+        </div>
+      </nav>
+
+      <main>
+        <div id="panel-bosses" class="tab-panel" role="tabpanel" aria-labelledby="tab-bosses">
+          <section class="tier-section panel" aria-labelledby="tier-heading">
+            <div class="section-heading">
+              <h2 id="tier-heading" class="section-title">Boss tier list</h2>
+              <p id="tier-category" class="section-subtitle"></p>
+            </div>
+            <div id="tier-root" class="tier-board"></div>
+          </section>
+
+          <section class="criteria panel" aria-labelledby="criteria-heading">
+            <h2 id="criteria-heading" class="section-title">How I tier</h2>
+            <ul class="criteria-list">
+              <li><strong>S</strong> — Iconic duelcraft: tense, readable, unforgettable rhythm.</li>
+              <li><strong>A</strong> — Excellent pressure or storytelling; a few fringes I forgive.</li>
+              <li><strong>B</strong> — Solid or memorable, but uneven pacing, arena, or gimmick tax.</li>
+              <li><strong>C</strong> — Rough edges dominate: trivial, chaotic, or structurally mean.</li>
+            </ul>
+          </section>
+        </div>
+
+        <div
+          id="panel-weapons"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-weapons"
+          hidden
+        >
+          <section class="tier-section panel" aria-labelledby="weapons-heading">
+            <div class="section-heading">
+              <h2 id="weapons-heading" class="section-title">Weapon tier list</h2>
+              <p id="weapons-category" class="section-subtitle"></p>
+            </div>
+            <div id="weapons-root" class="tier-board"></div>
+          </section>
+
+          <section class="criteria panel" aria-labelledby="weapons-criteria-heading">
+            <h2 id="weapons-criteria-heading" class="section-title">How I tier weapons</h2>
+            <ul class="criteria-list">
+              <li><strong>S</strong> — Defining tools: moveset, scaling, and PvE payoff that carry runs.</li>
+              <li><strong>A</strong> — Excellent picks with a niche, stat tax, or fringes I still recommend.</li>
+              <li><strong>B</strong> — Solid or situational—fine until something better appears.</li>
+              <li><strong>C</strong> — Trap picks, joke weapons, or gear that fights you more than foes.</li>
+            </ul>
+          </section>
+        </div>
+      </main>
+
+      <footer class="site-footer panel">
+        <p>
+          This is an unofficial, fan-made demo site. <strong>Dark Souls</strong> and related properties
+          belong to their respective owners. No affiliation or endorsement.
+        </p>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

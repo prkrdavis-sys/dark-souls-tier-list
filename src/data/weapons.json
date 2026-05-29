@@ -1,0 +1,714 @@
+{
+  "category": "Every right-hand weapon from the base game and Artorias of the Abyss (personal)",
+  "tierOrder": [
+    "S",
+    "A",
+    "B",
+    "C"
+  ],
+  "tiers": {
+    "S": [
+      {
+        "name": "Zweihander",
+        "note": "The poster child: low stat gate, stunlock machine, carries first playthroughs and challenge runs alike.",
+        "image": "/weapons/zweihander.png"
+      },
+      {
+        "name": "Claymore",
+        "note": "The honest workhorse—clean 1H/2H kit, great scaling, never embarrassed in any room.",
+        "image": "/weapons/claymore.png"
+      },
+      {
+        "name": "Black Knight Halberd",
+        "note": "Reach, speed, and a moveset that covers PvE sins; a staple the second stats line up.",
+        "image": "/weapons/black-knight-halberd.png"
+      },
+      {
+        "name": "Great Club",
+        "note": "Poise-breaking blunt trauma on a budget; ugly stats sheet, beautiful results.",
+        "image": "/weapons/great-club.png"
+      },
+      {
+        "name": "Large Club",
+        "note": "Lighter cousin to the Great Club—still stunlock royalty with even friendlier requirements.",
+        "image": "/weapons/large-club.png"
+      },
+      {
+        "name": "Quelaag's Furysword",
+        "note": "Fast curved sword with chip damage that never stops paying—Dex builds live here.",
+        "image": "/weapons/quelaags-furysword.png"
+      },
+      {
+        "name": "Uchigatana",
+        "note": "Dex 101: quick draw, bleed, and a moveset that rewards calm spacing from Undead Burg onward.",
+        "image": "/weapons/uchigatana.png"
+      },
+      {
+        "name": "Balder Side Sword",
+        "note": "Straight sword speed with a thrust R2 that solves problems—quiet S-tier until you notice.",
+        "image": "/weapons/balder-side-sword.png"
+      },
+      {
+        "name": "Moonlight Greatsword",
+        "note": "INT's holy laser blade—range and scaling that turns bosses into homework when you can wield it.",
+        "image": "/weapons/moonlight-greatsword.png"
+      }
+    ],
+    "A": [
+      {
+        "name": "Ricard's Rapier",
+        "note": "Fastest R1 in the game; PvP menace, PvE shredder if you respect stamina.",
+        "image": "/weapons/ricards-rapier.png"
+      },
+      {
+        "name": "Estoc",
+        "note": "Longest thrust reach, clean ripostes—patient builds swear by it.",
+        "image": "/weapons/estoc.png"
+      },
+      {
+        "name": "Halberd",
+        "note": "Spears-and-sweeps polearm that never went out of style; low investment, high return.",
+        "image": "/weapons/halberd.png"
+      },
+      {
+        "name": "Silver Knight Straight Sword",
+        "note": "Quick straight sword with solid Dex scaling—underrated until you try it.",
+        "image": "/weapons/silver-knight-straight-sword.png"
+      },
+      {
+        "name": "Black Knight Sword",
+        "note": "Vertical-heavy moveset with bonus lightning—reliable and satisfying.",
+        "image": "/weapons/black-knight-sword.png"
+      },
+      {
+        "name": "Great Scythe",
+        "note": "Bleed, reach, and dead-angle sweeps; farming it is worth the trip.",
+        "image": "/weapons/great-scythe.png"
+      },
+      {
+        "name": "Man-serpent Greatsword",
+        "note": "Wide R1 arcs with poise—simple inputs, huge coverage.",
+        "image": "/weapons/man-serpent-greatsword.png"
+      },
+      {
+        "name": "Gargoyle's Halberd",
+        "note": "Lightning bonus on a polearm chassis; versatile and forgiving.",
+        "image": "/weapons/gargoyles-halberd.png"
+      },
+      {
+        "name": "Demon's Spear",
+        "note": "Lightning spear with reach—safe poking that still hits hard.",
+        "image": "/weapons/demons-spear.png"
+      },
+      {
+        "name": "Iaito",
+        "note": "Longer katana for Dex purists who want range without Washing Pole quirks.",
+        "image": "/weapons/iaito.png"
+      },
+      {
+        "name": "Murakumo",
+        "note": "Curved greatsword weight with bleed—commitment pays off in stunlock chains.",
+        "image": "/weapons/murakumo.png"
+      },
+      {
+        "name": "Flamberge",
+        "note": "Bleed two-hander with a stylish moveset—riskier than Claymore, more personality.",
+        "image": "/weapons/flamberge.png"
+      },
+      {
+        "name": "Grant",
+        "note": "STR/FTH holy greathammer—slow but aura damage and sheer presence.",
+        "image": "/weapons/grant.png"
+      },
+      {
+        "name": "Avelyn",
+        "note": "Triple bolt burst—boss melting when you have the stats and bolts stocked.",
+        "image": "/weapons/avelyn.png"
+      },
+      {
+        "name": "Crystal Greatsword",
+        "note": "Temporary nuclear option—absurd burst for boss rush strats.",
+        "image": "/weapons/crystal-greatsword.png"
+      },
+      {
+        "name": "Black Knight Greataxe",
+        "note": "Heavy but hits like a truck with bonus lightning damage.",
+        "image": "/weapons/black-knight-greataxe.png"
+      },
+      {
+        "name": "Obsidian Greatsword",
+        "note": "Unique moveset on a STR/INT blade—memorable if niche.",
+        "image": "/weapons/obsidian-greatsword.png"
+      },
+      {
+        "name": "Dragonslayer Spear",
+        "note": "Lightning thrust/sweep hybrid—ornate but effective endgame.",
+        "image": "/weapons/dragonslayer-spear.png"
+      },
+      {
+        "name": "Washing Pole",
+        "note": "Absurd range katana—fragile stat reqs but dominates spacing wars.",
+        "image": "/weapons/washing-pole.png"
+      },
+      {
+        "name": "Logan's Catalyst",
+        "note": "Best INT scaling catalyst—the mage upgrade path is obvious.",
+        "image": "/weapons/logans-catalyst.png"
+      },
+      {
+        "name": "Ascended Pyromancy Flame",
+        "note": "Pyro's endgame—scaling that keeps fire relevant through NG+.",
+        "image": "/weapons/ascended-pyromancy-flame.png"
+      },
+      {
+        "name": "Black Bow of Pharis",
+        "note": "Longest range bow—pull aggro and snipe from safety.",
+        "image": "/weapons/black-bow-of-pharis.png"
+      },
+      {
+        "name": "Thorolund Talisman",
+        "note": "Best general miracle scaling—faith builds start and often finish here.",
+        "image": "/weapons/thorolund-talisman.png"
+      },
+      {
+        "name": "Silver Knight Spear",
+        "note": "Fast spear with solid Dex scaling—safe and consistent.",
+        "image": "/weapons/silver-knight-spear.png"
+      },
+      {
+        "name": "Chaos Blade",
+        "note": "Self-harm tax for top-tier damage—built for players who mean it.",
+        "image": "/weapons/chaos-blade.png"
+      },
+      {
+        "name": "Demon's Greataxe",
+        "note": "Slow windups, massive payoff—STR builds that commit win fights.",
+        "image": "/weapons/demons-greataxe.png"
+      },
+      {
+        "name": "Black Knight Greatsword",
+        "note": "Ultra with lightning bonus—poise and power for patient swings.",
+        "image": "/weapons/black-knight-greatsword.png"
+      }
+    ],
+    "B": [
+      {
+        "name": "Battle Axe",
+        "note": "Serviceable axe moveset—fine in a pinch, outclassed once greatswords arrive.",
+        "image": "/weapons/battle-axe.png"
+      },
+      {
+        "name": "Butcher Knife",
+        "note": "Quick axe with bleed—fun early, narrow endgame ceiling.",
+        "image": "/weapons/butcher-knife.png"
+      },
+      {
+        "name": "Crescent Axe",
+        "note": "Decent reach and scaling—middle of the axe pack.",
+        "image": "/weapons/crescent-axe.png"
+      },
+      {
+        "name": "Gargoyle Tail Axe",
+        "note": "Unique tail chopper—fun moveset, awkward stat spread.",
+        "image": "/weapons/gargoyle-tail-axe.png"
+      },
+      {
+        "name": "Golem Axe",
+        "note": "Heavy and slow—hits hard but timing windows feel punishing.",
+        "image": "/weapons/golem-axe.png"
+      },
+      {
+        "name": "Hand Axe",
+        "note": "Fast and light—utility pick, not a career weapon.",
+        "image": "/weapons/hand-axe.png"
+      },
+      {
+        "name": "Composite Bow",
+        "note": "Flexible stat scaling—good all-rounder for mixed builds.",
+        "image": "/weapons/composite-bow.png"
+      },
+      {
+        "name": "Darkmoon Bow",
+        "note": "Magic damage bow—niche but elegant for INT/FTH hybrids.",
+        "image": "/weapons/darkmoon-bow.png"
+      },
+      {
+        "name": "Longbow",
+        "note": "Standard sniping tool—reliable, unremarkable.",
+        "image": "/weapons/longbow.png"
+      },
+      {
+        "name": "Short Bow",
+        "note": "Quick shots at close range—outranged quickly.",
+        "image": "/weapons/short-bow.png"
+      },
+      {
+        "name": "Beatrice's Catalyst",
+        "note": "Solid mid-game INT option before Logan's.",
+        "image": "/weapons/beatrices-catalyst.png"
+      },
+      {
+        "name": "Demon's Catalyst",
+        "note": "STR/INT oddity—more novelty than meta.",
+        "image": "/weapons/demons-catalyst.png"
+      },
+      {
+        "name": "Sorcerer's Catalyst",
+        "note": "The baseline—works until better scaling appears.",
+        "image": "/weapons/sorcerers-catalyst.png"
+      },
+      {
+        "name": "Tin Banishment Catalyst",
+        "note": "Magic adjustment tool—situational utility.",
+        "image": "/weapons/tin-banishment-catalyst.png"
+      },
+      {
+        "name": "Heavy Crossbow",
+        "note": "Punchy bolts— slower reload than Avelyn dreams of.",
+        "image": "/weapons/heavy-crossbow.png"
+      },
+      {
+        "name": "Light Crossbow",
+        "note": "Fast hand crossbow—utility over raw DPS.",
+        "image": "/weapons/light-crossbow.png"
+      },
+      {
+        "name": "Sniper Crossbow",
+        "note": "Scoped precision—narrow use case, fair at it.",
+        "image": "/weapons/sniper-crossbow.png"
+      },
+      {
+        "name": "Gravelord Sword",
+        "note": "Curved GS with toxic—interesting, not essential.",
+        "image": "/weapons/gravelord-sword.png"
+      },
+      {
+        "name": "Server",
+        "note": "HP regen on hit—fun gimmick, mediocre moveset.",
+        "image": "/weapons/server.png"
+      },
+      {
+        "name": "Falchion",
+        "note": "Basic curved sword—fine until Quelaag's Furysword.",
+        "image": "/weapons/falchion.png"
+      },
+      {
+        "name": "Painting Guardian Sword",
+        "note": "Fast curved with bleed—fragile but stylish.",
+        "image": "/weapons/painting-guardian-sword.png"
+      },
+      {
+        "name": "Scimitar",
+        "note": "Starter curved sword—gets replaced.",
+        "image": "/weapons/scimitar.png"
+      },
+      {
+        "name": "Shotel",
+        "note": "Wall bypass R2—memorable trick, average elsewhere.",
+        "image": "/weapons/shotel.png"
+      },
+      {
+        "name": "Bandit's Knife",
+        "note": "Crit-focused dagger—backstab builds only.",
+        "image": "/weapons/bandits-knife.png"
+      },
+      {
+        "name": "Dagger",
+        "note": "Parry tool first, weapon second.",
+        "image": "/weapons/dagger.png"
+      },
+      {
+        "name": "Parrying Dagger",
+        "note": "Teaches parries—combat secondary.",
+        "image": "/weapons/parrying-dagger.png"
+      },
+      {
+        "name": "Priscilla's Dagger",
+        "note": "Permanent bleed—slow R1s limit the payoff.",
+        "image": "/weapons/priscillas-dagger.png"
+      },
+      {
+        "name": "Claw",
+        "note": "Fast fist weapon—fun, not flagship.",
+        "image": "/weapons/claw.png"
+      },
+      {
+        "name": "Demon's Great Hammer",
+        "note": "Massive damage—windup tax is real.",
+        "image": "/weapons/demons-great-hammer.png"
+      },
+      {
+        "name": "Dragon Tooth",
+        "note": "Pure STR brick—poise for days, speed for none.",
+        "image": "/weapons/dragon-tooth.png"
+      },
+      {
+        "name": "Smough's Hammer",
+        "note": "Enormous and slow—style points over efficiency.",
+        "image": "/weapons/smoughs-hammer.png"
+      },
+      {
+        "name": "Dragon King Greataxe",
+        "note": "STR greataxe with fire—heavy commitment.",
+        "image": "/weapons/dragon-king-greataxe.png"
+      },
+      {
+        "name": "Greataxe",
+        "note": "Standard greataxe—works, doesn't wow.",
+        "image": "/weapons/greataxe.png"
+      },
+      {
+        "name": "Dragonslayer Greatbow",
+        "note": "Greatbow for one-shot setups—niche boss tool.",
+        "image": "/weapons/dragonslayer-greatbow.png"
+      },
+      {
+        "name": "Gough's Greatbow",
+        "note": "Heavier greatbow—more punch, same narrow role.",
+        "image": "/weapons/goughs-greatbow.png"
+      },
+      {
+        "name": "Abyss Greatsword",
+        "note": "Artorias cosplay—cool lore, demanding stats.",
+        "image": "/weapons/abyss-greatsword.png"
+      },
+      {
+        "name": "Bastard Sword",
+        "note": "Reliable greatsword—Claymore's respectable sibling.",
+        "image": "/weapons/bastard-sword.png"
+      },
+      {
+        "name": "Great Lord Greatsword",
+        "note": "Endgame trophy—slow, stately, fair damage.",
+        "image": "/weapons/great-lord-greatsword.png"
+      },
+      {
+        "name": "Greatsword of Artorias",
+        "note": "Holy Artorias blade—split scaling keeps it mid.",
+        "image": "/weapons/greatsword-of-artorias.png"
+      },
+      {
+        "name": "Greatsword of Artorias (Cursed)",
+        "note": "Abyss variant—niche utility over raw power.",
+        "image": "/weapons/greatsword-of-artorias-cursed.png"
+      },
+      {
+        "name": "Stone Greatsword",
+        "note": "Magic greatsword—odd scaling, situational.",
+        "image": "/weapons/stone-greatsword.png"
+      },
+      {
+        "name": "Giant's Halberd",
+        "note": "Long polearm—reach without BK Halberd's grace.",
+        "image": "/weapons/giants-halberd.png"
+      },
+      {
+        "name": "Lifehunt Scythe",
+        "note": "Priscilla's scythe—bleed and range, stiff requirements.",
+        "image": "/weapons/lifehunt-scythe.png"
+      },
+      {
+        "name": "Lucerne",
+        "note": "Spear/halberd hybrid—decent pokes and sweeps.",
+        "image": "/weapons/lucerne.png"
+      },
+      {
+        "name": "Scythe",
+        "note": "Early bleed polearm—Great Scythe's little sibling.",
+        "image": "/weapons/scythe.png"
+      },
+      {
+        "name": "Titanite Catch Pole",
+        "note": "Unique moveset—more collector's piece.",
+        "image": "/weapons/titanite-catch-pole.png"
+      },
+      {
+        "name": "Blacksmith Giant Hammer",
+        "note": "Highest STR scaling hammer—slow as geology.",
+        "image": "/weapons/blacksmith-giant-hammer.png"
+      },
+      {
+        "name": "Blacksmith Hammer",
+        "note": "Quick hammer—blacksmith cosplay, modest damage.",
+        "image": "/weapons/blacksmith-hammer.png"
+      },
+      {
+        "name": "Club",
+        "note": "Simple bludgeon—Large Club's humble origin.",
+        "image": "/weapons/club.png"
+      },
+      {
+        "name": "Hammer of Vamos",
+        "note": "Lava hammer—fun fire chip, awkward reach.",
+        "image": "/weapons/hammer-of-vamos.png"
+      },
+      {
+        "name": "Mace",
+        "note": "Basic blunt—works, forgettable.",
+        "image": "/weapons/mace.png"
+      },
+      {
+        "name": "Morning Star",
+        "note": "Bleed hammer—interesting, not essential.",
+        "image": "/weapons/morning-star.png"
+      },
+      {
+        "name": "Pickaxe",
+        "note": "Thrust hammer—odd angles, fair damage.",
+        "image": "/weapons/pickaxe.png"
+      },
+      {
+        "name": "Reinforced Club",
+        "note": "Bleed club—early utility, late irrelevance.",
+        "image": "/weapons/reinforced-club.png"
+      },
+      {
+        "name": "Warpick",
+        "note": "Thrust mace—decent poise damage, narrow kit.",
+        "image": "/weapons/warpick.png"
+      },
+      {
+        "name": "Pyromancy Flame",
+        "note": "Where pyro starts—Ascended is the real destination.",
+        "image": "/weapons/pyromancy-flame.png"
+      },
+      {
+        "name": "Channeler's Trident",
+        "note": "Rare drop—magic spear with awkward moveset.",
+        "image": "/weapons/channelers-trident.png"
+      },
+      {
+        "name": "Four-pronged Plow",
+        "note": "Wide spear sweeps—clunky but reachy.",
+        "image": "/weapons/four-pronged-plow.png"
+      },
+      {
+        "name": "Moonlight Butterfly Horn",
+        "note": "Magic horn—pretty, not practical.",
+        "image": "/weapons/moonlight-butterfly-horn.png"
+      },
+      {
+        "name": "Partizan",
+        "note": "Spear with sweeps—middle of the spear pack.",
+        "image": "/weapons/partizan.png"
+      },
+      {
+        "name": "Pike",
+        "note": "Longest standard spear—spacing tool, slow recovery.",
+        "image": "/weapons/pike.png"
+      },
+      {
+        "name": "Spear",
+        "note": "The baseline poke—safe, unexciting.",
+        "image": "/weapons/spear.png"
+      },
+      {
+        "name": "Winged Spear",
+        "note": "Dex spear—fine until Demon's Spear.",
+        "image": "/weapons/winged-spear.png"
+      },
+      {
+        "name": "Astora's Straight Sword",
+        "note": "Faith straight sword—early aid, low ceiling.",
+        "image": "/weapons/astoras-straight-sword.png"
+      },
+      {
+        "name": "Barbed Straight Sword",
+        "note": "Bleed straight sword—niche pick.",
+        "image": "/weapons/barbed-straight-sword.png"
+      },
+      {
+        "name": "Broadsword",
+        "note": "Fast straight sword—solid early, replaced later.",
+        "image": "/weapons/broadsword.png"
+      },
+      {
+        "name": "Darksword",
+        "note": "STR straight sword—heavy R1s, narrow moveset.",
+        "image": "/weapons/darksword.png"
+      },
+      {
+        "name": "Longsword",
+        "note": "The tutorial that stays viable—honest, not flashy.",
+        "image": "/weapons/longsword.png"
+      },
+      {
+        "name": "Sunlight Straight Sword",
+        "note": "Co-op reward—decent, more symbol than meta.",
+        "image": "/weapons/sunlight-straight-sword.png"
+      },
+      {
+        "name": "Canvas Talisman",
+        "note": "Low req miracles—starter faith tool.",
+        "image": "/weapons/canvas-talisman.png"
+      },
+      {
+        "name": "Darkmoon Talisman",
+        "note": "INT talisman—hybrid casting option.",
+        "image": "/weapons/darkmoon-talisman.png"
+      },
+      {
+        "name": "Sunlight Talisman",
+        "note": "Co-op faith reward—fine, not Thorolund.",
+        "image": "/weapons/sunlight-talisman.png"
+      },
+      {
+        "name": "Talisman",
+        "note": "Standard faith tool—works until upgraded.",
+        "image": "/weapons/talisman.png"
+      },
+      {
+        "name": "Velka's Talisman",
+        "note": "Velka miracles—niche dark casting.",
+        "image": "/weapons/velkas-talisman.jpg"
+      },
+      {
+        "name": "Mail Breaker",
+        "note": "Armor-pierce thrust—situational.",
+        "image": "/weapons/mail-breaker.png"
+      },
+      {
+        "name": "Rapier",
+        "note": "Basic thrusting sword—Estoc and Ricard's outclass.",
+        "image": "/weapons/rapier.png"
+      },
+      {
+        "name": "Velka's Rapier",
+        "note": "Toxic rapier—status novelty over DPS.",
+        "image": "/weapons/velkas-rapier.png"
+      },
+      {
+        "name": "Demon Great Machete",
+        "note": "Chaos ember ultra—slow, awkward, mean when it lands.",
+        "image": "/weapons/demon-great-machete.png"
+      },
+      {
+        "name": "Dragon Greatsword",
+        "note": "Pure STR ultra—power without BK Greatsword's polish.",
+        "image": "/weapons/dragon-greatsword.png"
+      },
+      {
+        "name": "Greatsword",
+        "note": "Standard ultra—Zweihander's less famous cousin.",
+        "image": "/weapons/greatsword.png"
+      },
+      {
+        "name": "Guardian Tail",
+        "note": "Toxic whip—status over damage.",
+        "image": "/weapons/guardian-tail.png"
+      },
+      {
+        "name": "Notched Whip",
+        "note": "Bleed whip—better than most whips, low bar.",
+        "image": "/weapons/notched-whip.png"
+      },
+      {
+        "name": "Izalith Catalyst",
+        "note": "Pyro catalyst—beaten by Ascended Flame.",
+        "image": "/weapons/izalith-catalyst.png"
+      },
+      {
+        "name": "Manus Catalyst",
+        "note": "Dark sorcery—niche endgame tool.",
+        "image": "/weapons/manus-catalyst.png"
+      },
+      {
+        "name": "Oolacile Catalyst",
+        "note": "Early DLC catalyst—stepping stone.",
+        "image": "/weapons/oolacile-catalyst.png"
+      },
+      {
+        "name": "Oolacile Ivory Catalyst",
+        "note": "INT adjustment—utility, not DPS.",
+        "image": "/weapons/oolacile-ivory-catalyst.png"
+      },
+      {
+        "name": "Tin Crystallization Catalyst",
+        "note": "Cast without spells—very niche.",
+        "image": "/weapons/tin-crystallization-catalyst.png"
+      },
+      {
+        "name": "Tin Darkmoon Catalyst",
+        "note": "Adjust sorcery—specialist tool.",
+        "image": "/weapons/tin-darkmoon-catalyst.png"
+      },
+      {
+        "name": "Ivory Talisman",
+        "note": "Adjust miracles—utility over power.",
+        "image": "/weapons/ivory-talisman.png"
+      }
+    ],
+    "C": [
+      {
+        "name": "Broken Straight Sword",
+        "note": "A joke weapon that IS the joke—meme tier by design.",
+        "image": "/weapons/broken-straight-sword.png"
+      },
+      {
+        "name": "Straight Sword Hilt",
+        "note": "Pommel strikes only—challenge run material.",
+        "image": "/weapons/straight-sword-hilt.png"
+      },
+      {
+        "name": "Drake Sword",
+        "note": "Early crutch with no scaling—outgrown fast.",
+        "image": "/weapons/drake-sword.png"
+      },
+      {
+        "name": "Crystal Straight Sword",
+        "note": "Breaks on use—desperation pick, not a plan.",
+        "image": "/weapons/crystal-straight-sword.png"
+      },
+      {
+        "name": "Gold Tracer",
+        "note": "Priscilla's gold dagger—style run only.",
+        "image": "/weapons/gold-tracer.png"
+      },
+      {
+        "name": "Dark Silver Tracer",
+        "note": "Fast but feeble—paired with Gold for cosplay.",
+        "image": "/weapons/dark-silver-tracer.png"
+      },
+      {
+        "name": "Jagged Ghost Blade",
+        "note": "Ghost weapon—requires transient curse to even wield.",
+        "image": "/weapons/jagged-ghost-blade.png"
+      },
+      {
+        "name": "Ghost Blade",
+        "note": "Another cursed ghost blade—more hassle than harm.",
+        "image": "/weapons/ghost-blade.png"
+      },
+      {
+        "name": "Caestus",
+        "note": "Bare knuckles—needs buffs or desperation.",
+        "image": "/weapons/caestus.png"
+      },
+      {
+        "name": "Dark Hand",
+        "note": "Humanity drain—meme PvP tool, awful DPS.",
+        "image": "/weapons/dark-hand.png"
+      },
+      {
+        "name": "Dragon Bone Fist",
+        "note": "Dragon fist—slow, silly, signature move aside.",
+        "image": "/weapons/dragon-bone-fist.png"
+      },
+      {
+        "name": "Stone Greataxe",
+        "note": "Cursed stat requirements—pain before payoff.",
+        "image": "/weapons/stone-greataxe.png"
+      },
+      {
+        "name": "Whip",
+        "note": "Cannot stagger most foes—category handicap.",
+        "image": "/weapons/whip.png"
+      },
+      {
+        "name": "Shortsword",
+        "note": "Tiny reach—outclassed immediately.",
+        "image": "/weapons/shortsword.png"
+      }
+    ]
+  }
+}
